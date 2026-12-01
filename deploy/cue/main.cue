@@ -1279,10 +1279,32 @@ application: {
 					name:  "ENABLE_REPLAYGAIN"
 					value: "true"
 				}, {
-					// Settings > Deezer Album Fallback, off (as a variable it overrides the settings
-					// page). MusicBrainz Metadata is left on, its default
+					// Settings > Deezer Album Fallback and MusicBrainz Metadata, both off (as
+					// variables they override the settings page)
 					name:  "ENABLE_DEEZER_METADATA"
 					value: "false"
+				}, {
+					name:  "ENABLE_MUSICBRAINZ"
+					value: "false"
+				}, {
+					// Retag defaults (Settings > Retag): replace every MusicBrainz ID, replace the
+					// artist names with the artist's English or Latin-script alias (the credited
+					// name when there is none), and replace the cover. Anything left out takes the
+					// built-in default
+					name: "RETAG_DEFAULT_POLICY"
+					value: json.Marshal({
+						musicbrainz_albumid:        "overwrite"
+						musicbrainz_releasegroupid: "overwrite"
+						musicbrainz_albumartistid:  "overwrite"
+						musicbrainz_trackid:        "overwrite"
+						musicbrainz_releasetrackid: "overwrite"
+						musicbrainz_artistid:       "overwrite"
+						isrc:                       "overwrite"
+						artist:                     "overwrite"
+						albumartist:                "overwrite"
+						cover:                      "replace"
+						names:                      "alias"
+					})
 				}, {
 					name:  "NAVIDROME_URL"
 					value: "http://navidrome:4533"
