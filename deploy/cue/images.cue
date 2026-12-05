@@ -42,7 +42,7 @@ _image: {
 
 	"koreader": "ghcr.io/zephyros-dev/koreader:v2026.07.1@sha256:c4e48a27b6a451ce729baabb85092a202e67c92962b1eaa60f424141d89ce6f8"
 
-	"librespeed": "ghcr.io/linuxserver/librespeed:latest@sha256:ad54c25a773cd7bfad5fd5dd82a4987a899edb0a9762e285c842eeb16bef4244"
+	"librespeed": "ghcr.io/linuxserver/librespeed:latest@sha256:d0bd6c437360b1954620b5ce669a8a57846311407a6cc86b45cf2ab0acf9f7a8"
 
 	"lidarr": "ghcr.io/linuxserver/lidarr:latest@sha256:c4285344c994b34e1ae7db8d57c1702dcfe88b8e10c98a0cdf0f74aba8b58b9c"
 
