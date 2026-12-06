@@ -38,7 +38,7 @@ _image: {
 
 	"kavita": "ghcr.io/linuxserver/kavita:0.9.1@sha256:a8278b5343067887ecb83b80dcaf8eef52106c8d6a18c51f2a94f8d1f9032d2e"
 
-	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.0.0@sha256:4f2b170027735f48af4bbfaeb110c24d6929bfbe04877ff6abe18cfa437eb859"
+	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.0.5@sha256:47db941896a228699cd8ef77f91a37a66784ff00d33f92ed8e03841da10dc5ba"
 
 	"koreader": "ghcr.io/zephyros-dev/koreader:v2026.07.1@sha256:c4e48a27b6a451ce729baabb85092a202e67c92962b1eaa60f424141d89ce6f8"
 
