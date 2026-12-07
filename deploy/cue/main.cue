@@ -360,6 +360,102 @@ application: {
 		}
 	}
 
+	// https://github.com/sebitr/balancia
+	// Expense splitter. The app runs its own background jobs and migrations; the database is
+	// reached over the pod's localhost, so DATABASE_URL is set instead of the image's "db" host
+	balancia: {
+		param: {
+			backup:      true
+			caddy_proxy: 3000
+			dashy_icon:  "/icons/icon-192.png"
+			volumes: {
+				database: "./database/"
+				uploads:  "./uploads/"
+			}
+			secret: {
+				balancia_postgres_password: {
+					type:    "env"
+					content: _fact.balancia_postgres_password
+				}
+				balancia_auth_secret: {
+					type:    "env"
+					content: _fact.balancia_auth_secret
+				}
+				balancia_database_url: {
+					type:    "env"
+					content: "postgres://balancia:\(_fact.balancia_postgres_password)@localhost:5432/balancia"
+				}
+			}
+		}
+		pod: _profile.rootless_userns & {
+			spec: containers: list.Concat([[{
+				name:  "postgres"
+				image: "balancia-postgres"
+				env: [{
+					name:  "POSTGRES_USER"
+					value: "balancia"
+				}, {
+					name:  "POSTGRES_DB"
+					value: "balancia"
+				}, {
+					// Deterministic collation, as upstream's compose file does
+					name:  "POSTGRES_INITDB_ARGS"
+					value: "--locale=C --encoding=UTF8"
+				}, {
+					name: "POSTGRES_PASSWORD"
+					valueFrom: secretKeyRef: {
+						name: "balancia"
+						key:  "balancia_postgres_password"
+					}
+				}]
+				volumeMounts: [{
+					name:      "database"
+					mountPath: "/var/lib/postgresql:z"
+				}]
+			}], [if param.postgres_action == "none" for v in [{
+				name:  "web"
+				image: "balancia"
+				env: [{
+					name:  "APP_URL"
+					value: "https://balancia.\(_fact.server_domain)"
+				}, {
+					// Only caddy sits in front of it
+					name:  "TRUSTED_PROXY_HOPS"
+					value: "1"
+				}, {
+					name:  "STORAGE_LOCAL_PATH"
+					value: "/data/uploads"
+				}, {
+					// Nothing leaves the instance, not even crash reports
+					name:  "TELEMETRY_MODE"
+					value: "off"
+				}, {
+					name: "POSTGRES_PASSWORD"
+					valueFrom: secretKeyRef: {
+						name: "balancia"
+						key:  "balancia_postgres_password"
+					}
+				}, {
+					name: "DATABASE_URL"
+					valueFrom: secretKeyRef: {
+						name: "balancia"
+						key:  "balancia_database_url"
+					}
+				}, {
+					name: "AUTH_SECRET"
+					valueFrom: secretKeyRef: {
+						name: "balancia"
+						key:  "balancia_auth_secret"
+					}
+				}]
+				volumeMounts: [{
+					name:      "uploads"
+					mountPath: "/data/uploads:z"
+				}]
+			}] {v}]])
+		}
+	}
+
 	bazarr: {
 		param: {
 			backup:                       true

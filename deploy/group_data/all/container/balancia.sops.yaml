@@ -1,0 +1,17 @@
+balancia_postgres_password: ENC[AES256_GCM,data:qPfl9wA0ttxgJ9iP7apWiMOV5VLZyYZtIvmdqTee4cpFxqFjPBpeAjx6nbwupJgP,iv:PZc3k0yl6CoD7bVnwVrJ4kYvBGssw2iLBpFqNNZOCro=,tag:GDYhohANiLQdfL+N6bNEOw==,type:str]
+balancia_auth_secret: ENC[AES256_GCM,data:fzf8z2CMlKH/kjhfiBGif5srFwHvTy7pIn9T4zASebKDwPJ5Z9NPmWTyziMmtTu/dEyAHs4CPgyssvL93d9OVw==,iv:DhLHlVAyGdUKKpaYKMN0XPtbkhf9i+8smn8M/Pxk23Y=,tag:6+X+xNBXy5LEMgF1oZD6Bg==,type:str]
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBqZnhBaFJhVE5Wc3pMRExn
+            Nkd4b3ByOHlqWUEwRGJCVVh5aWJrOTJYTkZVCitSTE1xUWdadFhZOWNmMFl4emgr
+            aDJpUjJjWDA1MDNzY0RuVi95eFRQUTAKLS0tIGYvN1VjWWZCVDdXeHNaRG9xV0h5
+            dnRLU2F4M0hkNXNWSitHUDh2TTA5VzAKVr61ia5FzYo2U1r4Xf7oAuMsVmzacSRJ
+            FngW0aJ4sOM+x6c5kvmhYx3FBZUEGXS2tpdFAkCgtfjAJ0vJJmiDMA==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age19ycrg4v57swrmzsuffwxlrw7ld26wfttxag3r7qwqq4jaatdeeeq9kmsu2
+    lastmodified: "2026-12-07T13:00:59Z"
+    mac: ENC[AES256_GCM,data:A2MTRWrEKOHgZXD2jOEYbT5azA0t0okxBJlFHOsCydEjQ5neWGM/W7hIs2NrxGXbluVzNkYfXEEn7nHlo1fNAluRCIyUgVPAxxNFjvvtLlNPjyWpdty5YnKCy8LmYQ4HQ4tKmuX8AR3DUX6nCKdJ0HuHk/CPYI+ZP3a0m5HxXWU=,iv:oeYBc13qqRr4qnIf5Y8mBFd2z/yrA3csUIUpwByt7OU=,tag:+7TVnfcWEVsSIx/n7ENZXw==,type:str]
+    unencrypted_suffix: _unencrypted
+    version: 3.13.3
