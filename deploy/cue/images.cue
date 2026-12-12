@@ -12,7 +12,7 @@ _image: {
 
 	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:160c9d77c84f677c94b26bd4756374f9e5a482a2d225b727776e4d8ad864bf58"
 
-	"bazarr": "ghcr.io/linuxserver/bazarr:latest@sha256:77e30b8d0b2c2c5e23b011bb14b37ca590f17627bf2f0b4852323a3e6acd3ec6"
+	"bazarr": "ghcr.io/linuxserver/bazarr:latest@sha256:0cefde35456b7091f6431186d125f70b979584f1761b88e06656384a8e53fada"
 
 	"beszel": "docker.io/henrygd/beszel:0.21.2@sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2"
 
