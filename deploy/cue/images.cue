@@ -96,7 +96,7 @@ _image: {
 
 	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:5965c4fa29bdc5f2da0be179e12724c80c4afce1a839fcec265d534bd414c180"
 
-	"trilium": "ghcr.io/triliumnext/trilium:v0.108.0@sha256:2d4031c311d6395efddd29a006f2c4fab6b785aea35773ad0357d74c5fe90c43"
+	"trilium": "ghcr.io/triliumnext/trilium:v0.108.1@sha256:a023f1a6ffec527b0c4bff509f2f9a910aabeed7ec9be7858067646b99487bce"
 
 	"wealthfolio": "ghcr.io/wealthfolio/wealthfolio:3.13.0@sha256:6600feaa06910a35854bc07a4cdf943a29b4a7a443190912e3d3c02288533ed2"
 
