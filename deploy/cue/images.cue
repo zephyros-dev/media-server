@@ -78,7 +78,7 @@ _image: {
 
 	"prowlarr": "ghcr.io/linuxserver/prowlarr:latest@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67"
 
-	"pymedusa": "docker.io/pymedusa/medusa:master@sha256:6870f281e2944d4b3bcac4f87c64b3eb0970405448bf1757b9082c06174ec999"
+	"pymedusa": "docker.io/pymedusa/medusa:master@sha256:4137a011167feb123703098769aa05fe39aedeab44c72ca261d0d5f4a3d8ba8b"
 
 	"radarr": "ghcr.io/linuxserver/radarr:latest@sha256:aadd795db4c32fd8a94afce373491d37e8030a1c876b845b5eb37f18e79b9bda"
 
