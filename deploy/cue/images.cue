@@ -56,7 +56,7 @@ _image: {
 
 	"mood-analyzer": "ghcr.io/rflundgren/navidrome-mood-plugin:v0.10.1@sha256:fce6a9b890aec30adaa86e3c7dfa246ced58cef711f590a6c636ea88b14db118"
 
-	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:622f377e85c7805d1d375babc581650c8a20141e39ab44ec4dd08d59ea503e30"
+	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:48a4f867de4fbef26ab5e89a311f6e9a586ef0aca0fdc7b4fc3247b3ded07679"
 
 	"navidrome": "ghcr.io/navidrome/navidrome:0.64.2@sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52"
 
