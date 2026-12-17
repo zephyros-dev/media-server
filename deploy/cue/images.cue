@@ -48,7 +48,7 @@ _image: {
 
 	"librespeed": "ghcr.io/linuxserver/librespeed:latest@sha256:e553495f2bc8f2e20e7b1dd2c73367e4f885a489f685e5df7244bdc4be3496ea"
 
-	"lidarr": "ghcr.io/linuxserver/lidarr:latest@sha256:d5d36bde027db0f0a220998405133b91f2e0bb72126a581677457c05a251d6e4"
+	"lidarr": "ghcr.io/linuxserver/lidarr:latest@sha256:840da67c4cb3994238e3d05002851a0ff8f311eb0a37e622720b1e909ee987c9"
 
 	"miniflux": "ghcr.io/miniflux/miniflux:2.3.6-distroless@sha256:97d6c1b53be499b90293f4e0f1e1506ff2bce934fba959ace8df8569c061e087"
 
