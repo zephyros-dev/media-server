@@ -10,7 +10,7 @@ _image: {
 
 	"balancia": "ghcr.io/sebitr/balancia:3.0.1@sha256:53dead2b06d53d2b80ab136a60d68e00e2e52a422ec74655051b9eb831d2d613"
 
-	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:87009bc01b161292f16a51068cd9513d328976f61ce71975f9eb3ecb9b7961d4"
+	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d"
 
 	"bazarr": "ghcr.io/linuxserver/bazarr:latest@sha256:eadd15749fabef3d6a8e4c65488bf71ee4df82e16c8bc7a030abedb0078d3fdb"
 
@@ -52,7 +52,7 @@ _image: {
 
 	"miniflux": "ghcr.io/miniflux/miniflux:2.3.6-distroless@sha256:97d6c1b53be499b90293f4e0f1e1506ff2bce934fba959ace8df8569c061e087"
 
-	"miniflux-postgres": "docker.io/postgres:18-alpine@sha256:87009bc01b161292f16a51068cd9513d328976f61ce71975f9eb3ecb9b7961d4"
+	"miniflux-postgres": "docker.io/postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d"
 
 	"mood-analyzer": "ghcr.io/rflundgren/navidrome-mood-plugin:v0.10.1@sha256:fce6a9b890aec30adaa86e3c7dfa246ced58cef711f590a6c636ea88b14db118"
 
@@ -64,13 +64,13 @@ _image: {
 
 	"nextcloud-office": "docker.io/collabora/code:26.04.6.2.1@sha256:a2f5d4e88addd46033d8440f7a13b82f7e6fe444bf8c6b5a3eadc789f0b5342b"
 
-	"nextcloud-postgres": "docker.io/postgres:18-alpine@sha256:87009bc01b161292f16a51068cd9513d328976f61ce71975f9eb3ecb9b7961d4"
+	"nextcloud-postgres": "docker.io/postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d"
 
 	"nextcloud-redis": "docker.io/redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2"
 
 	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.5@sha256:a0f596c2aeee6391c24ccf2953737971f13976b14d4240525a447f209185e2c8"
 
-	"paperless-postgres": "docker.io/postgres:18-alpine@sha256:87009bc01b161292f16a51068cd9513d328976f61ce71975f9eb3ecb9b7961d4"
+	"paperless-postgres": "docker.io/postgres:18-alpine@sha256:5a7b763f3942d5a6fb42d1d966db8b86de69dfb6ebe7a95670231bc110622a9d"
 
 	"paperless-redis": "docker.io/redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2"
 
