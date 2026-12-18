@@ -76,7 +76,7 @@ _image: {
 
 	"paperless-tika": "docker.io/apache/tika:3.3.3.0@sha256:326b238b37904c94ff61fed87afe0af72e6a29fa715933b10af97b7d56f1d4cb"
 
-	"prowlarr": "ghcr.io/linuxserver/prowlarr:latest@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67"
+	"prowlarr": "ghcr.io/linuxserver/prowlarr:latest@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0"
 
 	"pymedusa": "docker.io/pymedusa/medusa:master@sha256:4137a011167feb123703098769aa05fe39aedeab44c72ca261d0d5f4a3d8ba8b"
 
