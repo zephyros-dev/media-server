@@ -94,7 +94,7 @@ _image: {
 
 	"timetagger": "ghcr.io/almarklein/timetagger:v26.1.3-nonroot@sha256:18a81afcb249142426fcff47bf9b54c343ca718a916f03d9722b84f8d7fafac6"
 
-	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:5965c4fa29bdc5f2da0be179e12724c80c4afce1a839fcec265d534bd414c180"
+	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:1e4550fd5a2ad828a77b80f7ebdebf1d28d1b442f6047a9dd4c307e4a3666a2a"
 
 	"trilium": "ghcr.io/triliumnext/trilium:v0.108.1@sha256:a023f1a6ffec527b0c4bff509f2f9a910aabeed7ec9be7858067646b99487bce"
 
