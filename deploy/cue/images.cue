@@ -88,7 +88,7 @@ _image: {
 
 	"slskd": "docker.io/slskd/slskd:0.26.2@sha256:d0963a3e5b16facd295bf4f2156dad0182f246b1b21a032cae12f5494c694843"
 
-	"speedtest": "lscr.io/linuxserver/speedtest-tracker:1.15.3@sha256:f3a43642191ee964718e8ea66eecfa0789d06b4e05c83a356b4e830e5d7eb1d1"
+	"speedtest": "lscr.io/linuxserver/speedtest-tracker:1.15.3@sha256:60bc15f1b022a47571999bc139d0bf2c842ea98b60f227f274ba3cc6c21adc23"
 
 	"syncthing": "docker.io/syncthing/syncthing:2.1.7@sha256:2b71da7c0d0a91a6ae5285ad079226fecc0a365d08b27720e1f7037b018f7546"
 
