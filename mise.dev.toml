@@ -2,4 +2,4 @@
 [tools]
 fd = "10.5.2"
 opentofu = "1.13.12"
-prek = "0.5.11"
+prek = "0.6.2"
