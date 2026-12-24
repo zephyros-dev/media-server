@@ -3,6 +3,8 @@
 set -euo pipefail
 
 eval "$(ssh-agent)" > /dev/null
+# Stop the agent with the deploy, or each run leaves one behind
+trap 'ssh-agent -k > /dev/null' EXIT
 sops -d secret/deployment/ssh_key.sops | ssh-add - &> /dev/null
 deploy=(uv run pyinfra deploy/inventory.py deploy/main.py --limit "${LIMIT:-server}" "$@")
 

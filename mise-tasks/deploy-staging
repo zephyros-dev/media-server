@@ -2,7 +2,9 @@
 #MISE description="Start the staging VM and run the pyinfra deployment on it (extra args go to pyinfra, e.g. --dry, --data apps=nextcloud). `stop` shuts the VM down instead"
 set -euo pipefail
 
-eval $(ssh-agent)
+eval "$(ssh-agent)" > /dev/null
+# Stop the agent with the deploy, or each run leaves one behind
+trap 'ssh-agent -k > /dev/null' EXIT
 sops -d secret/deployment/ssh_key.sops | ssh-add - &> /dev/null
 
 if [ "${1:-}" = stop ]; then
