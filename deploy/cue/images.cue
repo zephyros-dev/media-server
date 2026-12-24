@@ -8,7 +8,7 @@ _image: {
 
 	"audiobookshelf": "ghcr.io/advplyr/audiobookshelf:2.37.2@sha256:b897c33f05972fb1bf484f7487bc878fa91ec8691335c1db6e2929c3a7658efa"
 
-	"balancia": "ghcr.io/sebitr/balancia:3.0.1@sha256:53dead2b06d53d2b80ab136a60d68e00e2e52a422ec74655051b9eb831d2d613"
+	"balancia": "ghcr.io/sebitr/balancia:3.1.3@sha256:99ed31fc723c16f209de836c74ccaa18c443a2befc2b11f7d59586b6cf1ba21d"
 
 	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
