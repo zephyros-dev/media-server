@@ -82,7 +82,7 @@ _image: {
 
 	"radarr": "ghcr.io/linuxserver/radarr:latest@sha256:70ac2568d013c5dbdd19c4d44096aa21bf6bd4f72df1c0acbb5a032074b3ca3d"
 
-	"samba": "ghcr.io/servercontainers/samba:smbd-only-latest@sha256:31b90ea7fe3258d30fccd971c85743b92694605f4b43dc8a4df23a202fced06a"
+	"samba": "ghcr.io/servercontainers/samba:smbd-only-latest@sha256:7cd928672b082107f7a7269c25ddb9db60b64abfef692adcea849e3b4b874411"
 
 	"scrutiny": "ghcr.io/analogj/scrutiny:v0.10.0-omnibus@sha256:90062edac57a2bd891d641344184f5f730f19394b1124f6fc53904a3d8cb21c2"
 
