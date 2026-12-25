@@ -50,7 +50,7 @@ _image: {
 
 	"lidarr": "ghcr.io/linuxserver/lidarr:latest@sha256:a41dc107e2ef71a8f6dd4dffb0e3d996dbdf1861203198f59b8a522953d1e77d"
 
-	"miniflux": "ghcr.io/miniflux/miniflux:2.3.6-distroless@sha256:97d6c1b53be499b90293f4e0f1e1506ff2bce934fba959ace8df8569c061e087"
+	"miniflux": "ghcr.io/miniflux/miniflux:2.3.7-distroless@sha256:0e0f97ba1f908b026a53a79813971d87e449992b115a375a41e8006b043fc6ed"
 
 	"miniflux-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
