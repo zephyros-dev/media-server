@@ -84,7 +84,7 @@ _image: {
 
 	"samba": "ghcr.io/servercontainers/samba:smbd-only-latest@sha256:7cd928672b082107f7a7269c25ddb9db60b64abfef692adcea849e3b4b874411"
 
-	"scrutiny": "ghcr.io/analogj/scrutiny:v0.10.0-omnibus@sha256:90062edac57a2bd891d641344184f5f730f19394b1124f6fc53904a3d8cb21c2"
+	"scrutiny": "ghcr.io/analogj/scrutiny:v0.11.0-omnibus@sha256:076dcf959cc4565ad5d401d75132ea019a42a7e539ec95a6d6b68f88e7f82b5e"
 
 	"slskd": "docker.io/slskd/slskd:0.26.2@sha256:d0963a3e5b16facd295bf4f2156dad0182f246b1b21a032cae12f5494c694843"
 
