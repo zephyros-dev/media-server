@@ -24,7 +24,7 @@ _image: {
 
 	"dashy": "ghcr.io/lissy93/dashy:4.9.18@sha256:4549ee87a34db28693062184589ca5e82277bed9025b3a0b542003608361023c"
 
-	"filebrowser": "ghcr.io/gtsteffaniak/filebrowser:2.1.5-beta@sha256:ad68b009f69e66d65a66d5f83f67b9bb5cae588614ac415dc0b23132b939f177"
+	"filebrowser": "ghcr.io/gtsteffaniak/filebrowser:2.2.1-beta@sha256:166f132acb1831529390371d52146a30360cf02acea126b96f5855aa94cdae7c"
 
 	"flaresolverr": "ghcr.io/flaresolverr/flaresolverr:latest@sha256:c80ae007ce2ccdcd217a12426e4f039ef763ff90738c808d38810c3e59323767"
 
