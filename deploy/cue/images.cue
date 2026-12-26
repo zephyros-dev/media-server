@@ -6,7 +6,7 @@ package main
 _image: {
 	"actual": "docker.io/actualbudget/actual-server:26.12.0-alpine@sha256:a846c0e2696fb80ef7778def4997bdc906a85356148d4a38f62293b16d01b8bd"
 
-	"audiobookshelf": "ghcr.io/advplyr/audiobookshelf:2.37.2@sha256:b897c33f05972fb1bf484f7487bc878fa91ec8691335c1db6e2929c3a7658efa"
+	"audiobookshelf": "ghcr.io/advplyr/audiobookshelf:2.39.0@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed"
 
 	"balancia": "ghcr.io/sebitr/balancia:3.1.3@sha256:99ed31fc723c16f209de836c74ccaa18c443a2befc2b11f7d59586b6cf1ba21d"
 
