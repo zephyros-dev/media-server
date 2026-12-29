@@ -45,6 +45,20 @@
       "matchUpdateTypes": ["major", "minor"]
     },
     {
+      "description": "With automergeType branch, Renovate automerges at most 2 branches per run, so one branch per image leaves those late in the queue waiting for weeks",
+      "matchFileNames": ["deploy/cue/images.cue"],
+      "matchPackageNames": ["!/caddy/", "!/python/", "!/cue/", "!/ghcr.io\\/immich-app/"],
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "groupName": "image digests"
+    },
+    {
+      "description": "Apart from the digests, so that a version bump can be reverted on its own",
+      "matchFileNames": ["deploy/cue/images.cue"],
+      "matchPackageNames": ["!/caddy/", "!/python/", "!/cue/", "!/ghcr.io\\/immich-app/"],
+      "matchUpdateTypes": ["patch", "minor"],
+      "groupName": "image versions"
+    },
+    {
       "automerge": false,
       "groupName": "immich",
       "matchPackageNames": ["/ghcr.io/immich-app/"],
