@@ -8,7 +8,7 @@ _image: {
 
 	"audiobookshelf": "ghcr.io/advplyr/audiobookshelf:2.39.0@sha256:2a75a62a6f03133ec03a9464f925269fb97c9ccc2d044a469641d79297cf10ed"
 
-	"balancia": "ghcr.io/sebitr/balancia:3.2.0@sha256:6b1fdb7c2477eefea81cf91b564685851e0a911dc92a50ba0352a0f805265c34"
+	"balancia": "ghcr.io/sebitr/balancia:3.2.1@sha256:605191ddf0749dd42f001ad6a275aa5ef9b7c238c9d05ac655fdcb269289e766"
 
 	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
@@ -22,9 +22,9 @@ _image: {
 
 	"calibre-dl": "ghcr.io/calibrain/calibre-web-automated-book-downloader:v1.9.1@sha256:6dfa08d02fa72876f3420d39ab482dbe9613a09998d00048dd9ae26b5a297267"
 
-	"dashy": "ghcr.io/lissy93/dashy:4.9.18@sha256:4549ee87a34db28693062184589ca5e82277bed9025b3a0b542003608361023c"
+	"dashy": "ghcr.io/lissy93/dashy:4.10.11@sha256:8bfd927dde60b0dedf3d5184bfd34ec821e19857aaa05e7c2b0832a251328ae2"
 
-	"filebrowser": "ghcr.io/gtsteffaniak/filebrowser:2.2.1-beta@sha256:166f132acb1831529390371d52146a30360cf02acea126b96f5855aa94cdae7c"
+	"filebrowser": "ghcr.io/gtsteffaniak/filebrowser:2.2.2-beta@sha256:8017c98266858857ca73cf3d5bb364eb0e2d84cbff7d6e3b3140de5423674148"
 
 	"flaresolverr": "ghcr.io/flaresolverr/flaresolverr:latest@sha256:c80ae007ce2ccdcd217a12426e4f039ef763ff90738c808d38810c3e59323767"
 
@@ -42,7 +42,7 @@ _image: {
 
 	"kavita": "ghcr.io/linuxserver/kavita:0.9.2@sha256:c2850420c2a3ae627ba50f69cc44ba83838bce687f65c882497aba54f460bbc6"
 
-	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.4@sha256:a1ad5440e76e54453d6232119ee4316fb258fd960763c4701c467df1ab662e7b"
+	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.5@sha256:242dabc07c98833be9cceafbda03b232f628f55b4a254e6232610a7131ac988a"
 
 	"koreader": "ghcr.io/zephyros-dev/koreader:v2026.07.1@sha256:c4e48a27b6a451ce729baabb85092a202e67c92962b1eaa60f424141d89ce6f8"
 
@@ -58,7 +58,7 @@ _image: {
 
 	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:9ceac38d781ef7a0bf4bb2d7dd75ddbb9a1ade16d9567e3cec2933f8405edad9"
 
-	"navidrome": "ghcr.io/navidrome/navidrome:0.64.2@sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52"
+	"navidrome": "ghcr.io/navidrome/navidrome:0.66.0@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f"
 
 	"nextcloud": "docker.io/nextcloud:35.0.4@sha256:8c1f902eaa3790823facb734357a6697d606ef483a19a9db2b4999635085cfe1"
 
@@ -68,7 +68,7 @@ _image: {
 
 	"nextcloud-redis": "docker.io/redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2"
 
-	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.16@sha256:bb1516dc41ef6cfdea4a38101db56613d21238c6e7bd4cc0066c054a83634c1d"
+	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.18@sha256:6073304b61e6d264ba82e7f4efb0f419f866a15c6986662a0bc6606dd807ac78"
 
 	"paperless-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
@@ -88,7 +88,7 @@ _image: {
 
 	"slskd": "docker.io/slskd/slskd:0.26.2@sha256:d0963a3e5b16facd295bf4f2156dad0182f246b1b21a032cae12f5494c694843"
 
-	"speedtest": "lscr.io/linuxserver/speedtest-tracker:1.15.3@sha256:60bc15f1b022a47571999bc139d0bf2c842ea98b60f227f274ba3cc6c21adc23"
+	"speedtest": "lscr.io/linuxserver/speedtest-tracker:1.17.0@sha256:3f3a5ad975afdc6eb9f85f2b8837b6fc8a785fddb4588f61021e63f12c298037"
 
 	"syncthing": "docker.io/syncthing/syncthing:2.2.0@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078"
 
@@ -96,9 +96,9 @@ _image: {
 
 	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:4b6f09cc5c6664182f957b8fa2096e80e56f53cc9fde2da6ea2ea10a848fd582"
 
-	"trilium": "ghcr.io/triliumnext/trilium:v0.108.1@sha256:a023f1a6ffec527b0c4bff509f2f9a910aabeed7ec9be7858067646b99487bce"
+	"trilium": "ghcr.io/triliumnext/trilium:v0.109.0@sha256:c7552787839c7a4971d11680f414934115b352275dc4731822502fb88e0bdcbd"
 
-	"wealthfolio": "ghcr.io/wealthfolio/wealthfolio:3.13.1@sha256:a51bf08440ec3c517b728e4d5a7d9134cc564e1749eec45bd4f0b7f39573336e"
+	"wealthfolio": "ghcr.io/wealthfolio/wealthfolio:3.14.1@sha256:083fc9542e855fa9f9ef67e3c67ab330bdea4ef8ff17e59f43ec722bff9c2530"
 
 	"wol": "ghcr.io/sameerdhoot/wolweb:latest@sha256:5cd2aa228bc68d9e52e71c92c2aa354cab15731838e3fee80796c5209b3783f7"
 }
