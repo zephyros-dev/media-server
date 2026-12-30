@@ -48,7 +48,7 @@ _image: {
 
 	"librespeed": "ghcr.io/linuxserver/librespeed:latest@sha256:52473e2e0aa24a84391d66b0f1aeb591864af7de9cb4aaa229773aba351b94ed"
 
-	"lidarr": "ghcr.io/linuxserver/lidarr:latest@sha256:a41dc107e2ef71a8f6dd4dffb0e3d996dbdf1861203198f59b8a522953d1e77d"
+	"lidarr": "ghcr.io/linuxserver/lidarr:latest@sha256:bf97a09d257a9b6545ffd6dc1d14ac9c1d87ad8a59e7ff18cc008ef20de9038a"
 
 	"miniflux": "ghcr.io/miniflux/miniflux:2.3.7-distroless@sha256:0e0f97ba1f908b026a53a79813971d87e449992b115a375a41e8006b043fc6ed"
 
@@ -56,7 +56,7 @@ _image: {
 
 	"mood-analyzer": "ghcr.io/rflundgren/navidrome-mood-plugin:v0.10.1@sha256:fce6a9b890aec30adaa86e3c7dfa246ced58cef711f590a6c636ea88b14db118"
 
-	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:06615a4e750843d47ed96a6f0f5dd28bbc8389e3f5147a87bca9a4de2a3d6955"
+	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:17ec2583402a6951ac118ea134aba6dfabf673d2da2f737af81d57e7ffe4e184"
 
 	"navidrome": "ghcr.io/navidrome/navidrome:0.66.0@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f"
 
@@ -76,7 +76,7 @@ _image: {
 
 	"paperless-tika": "docker.io/apache/tika:3.4.0.0@sha256:9f3e5bb9da4229a971a4839416b3204499f20668ee834fa741a6a7504bbea7bf"
 
-	"prowlarr": "ghcr.io/linuxserver/prowlarr:latest@sha256:e89b1e7cabe90c1764742170febaaf01bb8feb2e59c1bbcdb76a3db20fd33c3f"
+	"prowlarr": "ghcr.io/linuxserver/prowlarr:latest@sha256:1e7ebf860496bf38d1fd2886a8589ec13b833f56f41e5a02f2ced826292673ae"
 
 	"pymedusa": "docker.io/pymedusa/medusa:master@sha256:4137a011167feb123703098769aa05fe39aedeab44c72ca261d0d5f4a3d8ba8b"
 
