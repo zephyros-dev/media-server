@@ -68,7 +68,7 @@ _image: {
 
 	"nextcloud-redis": "docker.io/redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2"
 
-	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.18@sha256:b3bb460eec075dc80f5d53275954cc56f0ea4e108672b6249141e7b6ea53003c"
+	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.19@sha256:ddb764b02da417ecd8c89189d8898779069052ebda192d3db8645df07aaa072d"
 
 	"paperless-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
