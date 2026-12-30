@@ -12,7 +12,7 @@ _image: {
 
 	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
-	"bazarr": "ghcr.io/linuxserver/bazarr:latest@sha256:80949d78aac6b9b1fb7a242b480e74b0370a80be966fc14bdd2133ecd93098fa"
+	"bazarr": "ghcr.io/linuxserver/bazarr:latest@sha256:492fc7168d647b0e01d4b1ebe4189f5d860aa67f58672cb91ea92bfd450831d9"
 
 	"beszel": "docker.io/henrygd/beszel:0.21.2@sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2"
 
@@ -40,7 +40,7 @@ _image: {
 
 	"jellyfin": "ghcr.io/jellyfin/jellyfin:10.11.11@sha256:45f648c382a0c8b552582fcea40e95cb17c5d475473a891cba0eb7523fb92112"
 
-	"kavita": "ghcr.io/linuxserver/kavita:0.9.2@sha256:c2850420c2a3ae627ba50f69cc44ba83838bce687f65c882497aba54f460bbc6"
+	"kavita": "ghcr.io/linuxserver/kavita:0.9.2@sha256:d04fb37d8c743ccee698dfccb23738b5136177ac47c7232a62c94f3e25903480"
 
 	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.5@sha256:242dabc07c98833be9cceafbda03b232f628f55b4a254e6232610a7131ac988a"
 
@@ -56,7 +56,7 @@ _image: {
 
 	"mood-analyzer": "ghcr.io/rflundgren/navidrome-mood-plugin:v0.10.1@sha256:fce6a9b890aec30adaa86e3c7dfa246ced58cef711f590a6c636ea88b14db118"
 
-	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:9ceac38d781ef7a0bf4bb2d7dd75ddbb9a1ade16d9567e3cec2933f8405edad9"
+	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:06615a4e750843d47ed96a6f0f5dd28bbc8389e3f5147a87bca9a4de2a3d6955"
 
 	"navidrome": "ghcr.io/navidrome/navidrome:0.66.0@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f"
 
@@ -68,7 +68,7 @@ _image: {
 
 	"nextcloud-redis": "docker.io/redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2"
 
-	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.18@sha256:6073304b61e6d264ba82e7f4efb0f419f866a15c6986662a0bc6606dd807ac78"
+	"paperless-gotenberg": "docker.io/gotenberg/gotenberg:9.18@sha256:b3bb460eec075dc80f5d53275954cc56f0ea4e108672b6249141e7b6ea53003c"
 
 	"paperless-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
@@ -94,7 +94,7 @@ _image: {
 
 	"timetagger": "ghcr.io/almarklein/timetagger:v26.1.3-nonroot@sha256:18a81afcb249142426fcff47bf9b54c343ca718a916f03d9722b84f8d7fafac6"
 
-	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:4b6f09cc5c6664182f957b8fa2096e80e56f53cc9fde2da6ea2ea10a848fd582"
+	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:53e08c2847a9208e8b94c554d92c115b1b4f0c72a74918b980ed8e6b1471ed62"
 
 	"trilium": "ghcr.io/triliumnext/trilium:v0.109.0@sha256:c7552787839c7a4971d11680f414934115b352275dc4731822502fb88e0bdcbd"
 
