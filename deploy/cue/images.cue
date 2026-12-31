@@ -18,7 +18,7 @@ _image: {
 
 	"beszel-agent": "docker.io/henrygd/beszel-agent:0.22.0@sha256:9f53c40dc1582e70e756a116b05de91a2fea0e0d418c79795230bb2e047af2f7"
 
-	"calibre": "ghcr.io/linuxserver/calibre:9.21.0@sha256:b5fe87a9d43d88f309972ab1a45a963883405ab35913d1d80854aeeb210e41a6"
+	"calibre": "ghcr.io/linuxserver/calibre:9.21.0@sha256:a04517f50765c1adf1b28ebbc8114a9d274b793ebabcba124bfbda717ca337d7"
 
 	"calibre-dl": "ghcr.io/calibrain/calibre-web-automated-book-downloader:v1.9.1@sha256:6dfa08d02fa72876f3420d39ab482dbe9613a09998d00048dd9ae26b5a297267"
 
@@ -56,7 +56,7 @@ _image: {
 
 	"mood-analyzer": "ghcr.io/rflundgren/navidrome-mood-plugin:v0.10.1@sha256:fce6a9b890aec30adaa86e3c7dfa246ced58cef711f590a6c636ea88b14db118"
 
-	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:17ec2583402a6951ac118ea134aba6dfabf673d2da2f737af81d57e7ffe4e184"
+	"musicgrabber": "docker.io/g33kphr33k/musicgrabber:dev@sha256:60d5eee328471cd098b3cd92e5f51a13f4d20a585677d16fce5d8a547d4d5673"
 
 	"navidrome": "ghcr.io/navidrome/navidrome:0.66.0@sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f"
 
