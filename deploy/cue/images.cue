@@ -42,7 +42,7 @@ _image: {
 
 	"kavita": "ghcr.io/linuxserver/kavita:0.9.2@sha256:d04fb37d8c743ccee698dfccb23738b5136177ac47c7232a62c94f3e25903480"
 
-	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.5@sha256:242dabc07c98833be9cceafbda03b232f628f55b4a254e6232610a7131ac988a"
+	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.6@sha256:73a9a316aae6298d90eceeff58b5e5044ecf81756a1cf8918092cbd2b1026576"
 
 	"koreader": "ghcr.io/zephyros-dev/koreader:v2026.07.1@sha256:c4e48a27b6a451ce729baabb85092a202e67c92962b1eaa60f424141d89ce6f8"
 
@@ -88,7 +88,7 @@ _image: {
 
 	"slskd": "docker.io/slskd/slskd:0.26.2@sha256:d0963a3e5b16facd295bf4f2156dad0182f246b1b21a032cae12f5494c694843"
 
-	"speedtest": "lscr.io/linuxserver/speedtest-tracker:1.18.0@sha256:a46e1e0869bfe4b793560218b82a31619e6f770b86808f0a4e4903d1960fb1a1"
+	"speedtest": "lscr.io/linuxserver/speedtest-tracker:1.19.0@sha256:d28fc3e10bd9b888b12f8ca695549c8e1166ff4dec7d4c7b5f036e5481211909"
 
 	"syncthing": "docker.io/syncthing/syncthing:2.2.0@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078"
 
