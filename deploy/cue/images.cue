@@ -20,9 +20,9 @@ _image: {
 
 	"calibre": "ghcr.io/linuxserver/calibre:9.21.0@sha256:a04517f50765c1adf1b28ebbc8114a9d274b793ebabcba124bfbda717ca337d7"
 
-	"calibre-dl": "ghcr.io/calibrain/calibre-web-automated-book-downloader:v1.9.1@sha256:6dfa08d02fa72876f3420d39ab482dbe9613a09998d00048dd9ae26b5a297267"
+	"calibre-dl": "ghcr.io/calibrain/calibre-web-automated-book-downloader:v1.9.2@sha256:c6f900b9170754a5c50abca3ef33c0ba5cf08378640ac7daa6e9bc66719b3f91"
 
-	"dashy": "ghcr.io/lissy93/dashy:4.10.17@sha256:1f8a4883304ff5e7d4337c05ed4832b6efc472c296c155cd4cc02cc2096812d9"
+	"dashy": "ghcr.io/lissy93/dashy:4.11.0@sha256:aa0fbcc63a3158f9a0ed52e312691e98f224d819312fe85637c1456a42c33100"
 
 	"filebrowser": "ghcr.io/gtsteffaniak/filebrowser:2.2.2-beta@sha256:8017c98266858857ca73cf3d5bb364eb0e2d84cbff7d6e3b3140de5423674148"
 
@@ -42,7 +42,7 @@ _image: {
 
 	"kavita": "ghcr.io/linuxserver/kavita:0.9.2@sha256:d04fb37d8c743ccee698dfccb23738b5136177ac47c7232a62c94f3e25903480"
 
-	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.6@sha256:73a9a316aae6298d90eceeff58b5e5044ecf81756a1cf8918092cbd2b1026576"
+	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.7@sha256:fc614328be9cc0b52d614f2ac12d78dc17654b6a2b70e3c2e1b5612fabe6f94c"
 
 	"koreader": "ghcr.io/zephyros-dev/koreader:v2026.07.1@sha256:c4e48a27b6a451ce729baabb85092a202e67c92962b1eaa60f424141d89ce6f8"
 
@@ -96,7 +96,7 @@ _image: {
 
 	"transmission": "ghcr.io/linuxserver/transmission:latest@sha256:53e08c2847a9208e8b94c554d92c115b1b4f0c72a74918b980ed8e6b1471ed62"
 
-	"trilium": "ghcr.io/triliumnext/trilium:v0.109.0@sha256:c7552787839c7a4971d11680f414934115b352275dc4731822502fb88e0bdcbd"
+	"trilium": "ghcr.io/triliumnext/trilium:v0.109.1@sha256:83b16f3812faafed2989b801c7716e2c3746f6eaff51dc37cf0f6bfad5aa1ddc"
 
 	"wealthfolio": "ghcr.io/wealthfolio/wealthfolio:3.14.1@sha256:083fc9542e855fa9f9ef67e3c67ab330bdea4ef8ff17e59f43ec722bff9c2530"
 
