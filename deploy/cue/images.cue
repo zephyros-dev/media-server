@@ -8,7 +8,7 @@ _image: {
 
 	"audiobookshelf": "ghcr.io/advplyr/audiobookshelf:3.0.1@sha256:75bb72d40f0bc36791f24c3a1aef95cd4ddab3e1e39ad5eab9ea4fca91a9ef69"
 
-	"balancia": "ghcr.io/sebitr/balancia:3.2.1@sha256:605191ddf0749dd42f001ad6a275aa5ef9b7c238c9d05ac655fdcb269289e766"
+	"balancia": "ghcr.io/sebitr/balancia:3.3.0@sha256:5d2195d6f946de2505f86b61eb92de1933fc82603464f6ddc7024b01bfa843be"
 
 	"balancia-postgres": "docker.io/postgres:18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
 
@@ -18,7 +18,7 @@ _image: {
 
 	"beszel-agent": "docker.io/henrygd/beszel-agent:0.22.0@sha256:9f53c40dc1582e70e756a116b05de91a2fea0e0d418c79795230bb2e047af2f7"
 
-	"calibre": "ghcr.io/linuxserver/calibre:9.21.0@sha256:a04517f50765c1adf1b28ebbc8114a9d274b793ebabcba124bfbda717ca337d7"
+	"calibre": "ghcr.io/linuxserver/calibre:9.22.0@sha256:aa3b09eb53fb97caa3f6ef0c359fc93434ced9f6f89a26f6dd57296ae58da532"
 
 	"calibre-dl": "ghcr.io/calibrain/calibre-web-automated-book-downloader:v1.9.2@sha256:c6f900b9170754a5c50abca3ef33c0ba5cf08378640ac7daa6e9bc66719b3f91"
 
@@ -42,7 +42,7 @@ _image: {
 
 	"kavita": "ghcr.io/linuxserver/kavita:0.9.2@sha256:d04fb37d8c743ccee698dfccb23738b5136177ac47c7232a62c94f3e25903480"
 
-	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.2.7@sha256:fc614328be9cc0b52d614f2ac12d78dc17654b6a2b70e3c2e1b5612fabe6f94c"
+	"knightloader": "ghcr.io/junkerderprovinz/knightloader:3.3.0@sha256:eb44a6c058f22a3e6d38b6d0f84de1d39b5209aaca8f4c89f416fbe43e95b5b4"
 
 	"koreader": "ghcr.io/zephyros-dev/koreader:v2026.07.1@sha256:c4e48a27b6a451ce729baabb85092a202e67c92962b1eaa60f424141d89ce6f8"
 
